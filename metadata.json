@@ -1,0 +1,6 @@
+{
+  "name": "GOVAI",
+  "description": "Trợ lý công vụ số hỗ trợ số hóa hồ sơ, truy vấn thông tin, báo cáo thông minh và tự động hóa biên bản cuộc họp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
